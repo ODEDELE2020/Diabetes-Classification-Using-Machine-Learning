@@ -7,7 +7,7 @@ This project focuses on predicting diabetes occurrences using the **Pima Indians
 ## Visuals & Demo
 
 * **Project Diagram:** ![Diagram](assets/diagram.png)
-* **Documentation:** [Download Notebook](assets/Diabetes_Classification.ipynb)
+* **Documentation:** [Download Notebook](assets/Diabetes_Classification.pdf)
 
 ---
 
